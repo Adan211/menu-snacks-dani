@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: 'Arial';
+    background: url('assets/img/Logo.png') no-repeat center center fixed;
+    background-size: cover;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.logo {
+    width: 140px;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 140px;
+    margin-bottom: 10px;
+
+    background: white;
+    padding: 10px;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.container {
+    backdrop-filter: blur(6px);
+}
+
+h1 {
+    color: #ff7a00;
+}
+
+/* CARRUSEL */
+.carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px;
+    scroll-snap-type: x mandatory;
+}
+
+/* TARJETAS */
+.card {
+    min-width: 250px;
+    background: white;
+    border-radius: 20px;
+    padding: 10px;
+    scroll-snap-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card h2 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    color: #ff3c00;
+    font-weight: bold;
+}
+
+/* SCROLL BONITO */
+.carousel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #ff7a00;
+    border-radius: 10px;
+}
